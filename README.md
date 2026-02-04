@@ -1,12 +1,9 @@
-# AI Sudoku
-
-Play the Sudoku Game online: [Live Demo](https://anaswara-prasobh.github.io/Sudoku-Game/)
-
 # 🧩 Interactive Sudoku Game
 
 A fully functional, responsive Sudoku game built with HTML, CSS, and JavaScript. Features random puzzle generation, real-time validation, hints, and a timer.
 
 ## 🎮 Live Demo
+Play the Sudoku Game online: [Live Demo](https://anaswara-prasobh.github.io/Sudoku-Game/)
 
 Deploy to:
 - **GitHub Pages** - Free
