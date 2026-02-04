@@ -1,3 +1,7 @@
+# AI Sudoku
+
+Play the Sudoku Game online: [Live Demo](https://anaswara-prasobh.github.io/Sudoku-Game/)
+
 # 🧩 Interactive Sudoku Game
 
 A fully functional, responsive Sudoku game built with HTML, CSS, and JavaScript. Features random puzzle generation, real-time validation, hints, and a timer.
@@ -6,8 +10,6 @@ A fully functional, responsive Sudoku game built with HTML, CSS, and JavaScript.
 
 Deploy to:
 - **GitHub Pages** - Free
-- **Netlify** - Free, recommended
-- **Vercel** - Free, very fast
 - **Heroku** - Free tier available
 
 ## ✨ Features
@@ -83,31 +85,6 @@ This means:
 # 5. Site available at: yourusername.github.io/sudoku-game
 ```
 
-### Netlify
-
-```bash
-# Option 1: Drag & Drop
-# 1. Go to app.netlify.com
-# 2. Drag your folder with files
-# 3. Done! (auto-generated domain)
-
-# Option 2: Connect GitHub
-# 1. Go to app.netlify.com
-# 2. Click "New site from Git"
-# 3. Select sudoku-game repository
-# 4. Auto-deploys on every push
-```
-
-### Vercel
-
-```bash
-# 1. Push to GitHub
-# 2. Go to vercel.com
-# 3. Click "Import Project"
-# 4. Select GitHub repository
-# 5. Click Deploy
-# 6. Instant deployment!
-```
 
 ## 📊 Difficulty Levels
 
