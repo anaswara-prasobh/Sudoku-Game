@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Nonet - Sudoku Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>The Nonet</h1>
+    </header>
+    <div class="container">
+        <h2>Sudoku Game</h2>
+        
+        <div class="game-info">
+            <div class="timer-container">
+                <span class="timer-label">Time:</span>
+                <span class="timer" id="timer">00:00</span>
+            </div>
+            <div class="difficulty-container">
+                <label for="difficulty">Difficulty:</label>
+                <select id="difficulty">
+                    <option value="easy">Easy (40 cells)</option>
+                    <option value="medium" selected>Medium (50 cells)</option>
+                    <option value="hard">Hard (60 cells)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="game-container">
+            <div class="sudoku-grid" id="sudokuGrid"></div>
+        </div>
+
+        <div class="button-group">
+            <button class="btn btn-primary" id="checkBtn"><i class="fas fa-check"></i> Check Solution</button>
+            <button class="btn btn-secondary" id="hintBtn"><i class="fas fa-lightbulb"></i> Get Hint</button>
+            <button class="btn btn-warning" id="resetBtn"><i class="fas fa-redo"></i> Reset Game</button>
+            <button class="btn btn-success" id="newGameBtn"><i class="fas fa-dice-d6"></i> New Game</button>
+        </div>
+
+        <div class="message-container" id="messageContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
